@@ -586,6 +586,7 @@ body.stu .tonly{display:none!important}
 .ct-bos{text-align:left}.ct-l{text-decoration:none}
 #toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,140%);background:#1a0508;color:#fff;border:2px solid #e9b44c;padding:12px 18px;border-radius:14px;z-index:9999;max-width:min(92vw,420px);box-shadow:0 10px 30px rgba(0,0,0,.4);transition:transform .35s cubic-bezier(.2,1.4,.4,1);font-size:15px;line-height:1.4}
 #toast.on{transform:translate(-50%,0)}
+#toast:not(.on){visibility:hidden;transition:transform .35s,visibility 0s .35s}
 .gon-chips{display:flex;flex-wrap:wrap;gap:6px}
 .gon-chip{border:0;border-left:4px solid var(--ct);background:color-mix(in srgb,var(--ct) 10%,#fff);border-radius:8px;padding:6px 10px;font-size:14px;cursor:pointer;max-width:100%;text-align:left}
 .gon-chip span{font-weight:700}
@@ -627,6 +628,11 @@ body.standalone .shrbtn{right:calc(max(4vw,12px) + 150px)}
 .sh-btns .sh-wa{background:#25d366;color:#fff;border:0}.sh-btns .sh-nat{background:#8e1022;color:#fff;border:0;grid-column:1/-1}
 .sh-x{margin-top:12px;background:none;border:0;color:#6b5a55;font-weight:700;cursor:pointer;min-height:40px}
 </style>
+<style data-st>
+#recFile{max-width:100%;display:block;margin-top:4px}
+#duygu .row>div[style*="flex:1"]{min-width:0}
+@media (max-width:760px){.shrbtn,body.standalone .shrbtn{top:52px;left:max(4vw,12px);right:auto;width:34px;height:34px;min-height:34px;padding:0;justify-content:center;border-radius:50%}.shrbtn .shr-t{display:none}.curtain .shrbtn svg{width:17px;height:17px}}
+</style>
 </head>
 <body>
 <div id="splash" class="hide" role="dialog" aria-modal="true" aria-label="Hoş geldin">
@@ -650,7 +656,7 @@ body.standalone .shrbtn{right:calc(max(4vw,12px) + 150px)}
 <path d="M0 0H1200V34Q1170 58 1140 34Q1110 58 1080 34Q1050 58 1020 34Q990 58 960 34Q930 58 900 34Q870 58 840 34Q810 58 780 34Q750 58 720 34Q690 58 660 34Q630 58 600 34Q570 58 540 34Q510 58 480 34Q450 58 420 34Q390 58 360 34Q330 58 300 34Q270 58 240 34Q210 58 180 34Q150 58 120 34Q90 58 60 34Q30 58 0 34Z" fill="#6d0a19"/>
 <path d="M0 30H1200" stroke="#f4c430" stroke-width="3" opacity=".7"/>
 </svg>
-<button class="modebtn" id="modeBtn">Mod</button><button class="grpbtn" id="grpBtn" style="display:none">Grup</button><button class="instbtn" id="instBtn">⤓ Yükle</button><button class="shrbtn" id="shrBtn" aria-label="Uygulamayı paylaş"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4" fill="none" stroke="currentColor" stroke-width="2"/></svg>Paylaş</button><div class="ttl"><h1>Sahne Tozu</h1><p>Okul tiyatro ekibi için oyunculuk atölyesi</p></div>
+<button class="modebtn" id="modeBtn">Mod</button><button class="grpbtn" id="grpBtn" style="display:none">Grup</button><button class="instbtn" id="instBtn">⤓ Yükle</button><button class="shrbtn" id="shrBtn" aria-label="Uygulamayı paylaş"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4" fill="none" stroke="currentColor" stroke-width="2"/></svg><span class="shr-t">Paylaş</span></button><div class="ttl"><h1>Sahne Tozu</h1><p>Okul tiyatro ekibi için oyunculuk atölyesi</p></div>
 </header>
 <nav><div class="tabs" id="tabs"></div></nav>
 <main><div class="subnav" id="subnav" role="navigation" aria-label="Alt bölümler"></div>
