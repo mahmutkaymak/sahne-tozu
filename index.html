@@ -820,6 +820,14 @@ body.siir .hero{background:#0d1033}
 <style data-st>.y-up{background:var(--bg)!important;color:var(--ink)!important;border:1.5px solid var(--line)!important;border-radius:10px;padding:8px 14px;font-weight:700}</style>
 <style data-st>.y-as{margin:8px 2px 0;color:#2f7d32}.y-ata{margin-top:14px;border-left:6px solid var(--spot)}.y-ata input{width:100%}.ct-yr{width:100%;margin:10px 0 4px;min-height:52px;font-size:17px}</style>
 <style data-st>.y-top .row>label:first-child{flex:1 1 100%}.y-top .row>label:first-child select{width:100%}</style>
+<style data-st>
+.bol-back{display:flex!important;align-items:center;justify-content:center;gap:10px;width:100%;max-width:520px;margin:6px auto 14px!important;padding:6px 6px 6px 6px!important;min-height:54px!important;border-radius:99px!important;background:rgba(20,6,10,.6)!important;border:2px solid #f4c430!important;color:#fff!important;text-decoration:none!important;box-shadow:0 0 0 4px rgba(244,196,48,.18),0 8px 22px rgba(0,0,0,.35);animation:bbGlow 2.4s ease-in-out infinite}
+.bol-back .bb-now{padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.12);font-weight:800;font-size:15px}
+.bol-back .bb-sw{font-size:22px;color:#f4c430;font-weight:800}
+.bol-back .bb-go{flex:1;padding:10px 16px;border-radius:99px;background:#f4c430;color:#2a0509;font-weight:800;font-size:16px}
+.bol-back:hover .bb-go{background:#ffd95a}
+@keyframes bbGlow{50%{box-shadow:0 0 0 8px rgba(244,196,48,.08),0 8px 22px rgba(0,0,0,.35)}}
+</style>
 </head>
 <body>
 <div id="splash" class="hide" role="dialog" aria-modal="true" aria-label="Hoş geldin">
@@ -4738,9 +4746,9 @@ const setBolum=b=>{save('bolum',b);applyBolum();navRender();try{grpBtnRender()}c
 /* splash: bölüm adımı */
 (()=>{const inn=document.querySelector('#splash .sp-in');const btns=inn&&inn.querySelector('.sp-btns');if(!btns)return;const d=document.createElement('div');d.id='bolSel';d.className='bol-sel';
 d.innerHTML='<button class="bol" data-bol="tiyatro">'+BOL_ART.tiyatro+'<b>Tiyatro</b><span>Oyunculuk, doğaçlama, skeçler, sahne</span></button><button class="bol" data-bol="siir">'+BOL_ART.siir+'<b>Şiir</b><span>Şiir okuma, nefes, vurgu, dinleti</span></button>';
-inn.insertBefore(d,btns);const back=document.createElement('button');back.id='bolBack';back.className='bol-back';back.textContent='‹ Bölüm değiştir';btns.after(back);
-d.addEventListener('click',e=>{const b=e.target.closest('[data-bol]');if(!b)return;setBolum(b.dataset.bol);spStep(2)});back.onclick=()=>spStep(1)})();
-const spStep=n=>{const sp=$('splash');const SI=isSiir();const ps=$('pickStu'),pt=$('pickTea');if(ps)ps.querySelector('span').textContent=SI?'Şiirini işaretle, nefes çalış, okumanı kaydet':'Isın, skeçleri oku, rolünü ezberle, sesini dene';if(pt)pt.querySelector('span').textContent=SI?'Şiir kütüphanesi, atama, yoklama, pasaport ve dinleti':'Yıllık program, prova planı, ekip ve bütün araçlar';sp.classList.toggle('st1',n===1);sp.classList.toggle('st2',n===2);const p=sp.querySelector('.sp-in>p');if(p)p.textContent=n===1?'Perde açılıyor. Hangi sahneye çıkıyorsun?':(isSiir()?'Şiir bölümü.':'Tiyatro bölümü.')+' Sen kimsin?';const b=$('pinBox');if(b&&n===1)b.classList.add('hide')};
+inn.insertBefore(d,btns);const back=document.createElement('button');back.id='bolBack';back.className='bol-back';back.type='button';btns.before(back);
+d.addEventListener('click',e=>{const b=e.target.closest('[data-bol]');if(!b)return;setBolum(b.dataset.bol);spStep(2)});back.onclick=()=>{setBolum(isSiir()?'tiyatro':'siir');spStep(2)}})();
+const spStep=n=>{const sp=$('splash');const SI=isSiir();const bb=$('bolBack');if(bb)bb.innerHTML='<span class="bb-now">'+(SI?'🖋 Şiir':'🎭 Tiyatro')+'</span><span class="bb-sw">⇄</span><span class="bb-go">'+(SI?'Tiyatro':'Şiir')+' bölümüne geç</span>';const ps=$('pickStu'),pt=$('pickTea');if(ps)ps.querySelector('span').textContent=SI?'Şiirini işaretle, nefes çalış, okumanı kaydet':'Isın, skeçleri oku, rolünü ezberle, sesini dene';if(pt)pt.querySelector('span').textContent=SI?'Şiir kütüphanesi, atama, yoklama, pasaport ve dinleti':'Yıllık program, prova planı, ekip ve bütün araçlar';sp.classList.toggle('st1',n===1);sp.classList.toggle('st2',n===2);const p=sp.querySelector('.sp-in>p');if(p)p.textContent=n===1?'Perde açılıyor. Hangi sahneye çıkıyorsun?':(isSiir()?'Şiir bölümü.':'Tiyatro bölümü.')+' Sen kimsin?';const b=$('pinBox');if(b&&n===1)b.classList.add('hide')};
 
 /* ---------- ŞİİR: ANA SAHNE, GÖNDER, ÇANTA ---------- */
 const siirHome=()=>{const D=dnGet(),days=D.tarih?Math.ceil((new Date(D.tarih)-new Date(todayISO()))/864e5):null;const all=[...SIIR_LIB,...siirEk()];const pd=all[Math.floor(Date.now()/864e5)%all.length];
