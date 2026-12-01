@@ -783,6 +783,41 @@ body.siir .hero{background:#0d1033}
 @media(max-width:700px){.an-g,.an-q{grid-template-columns:1fr}}
 </style>
 <style data-st>.ez-lv button.on{color:var(--ink)!important;font-weight:800}.stp-i.cur b{color:var(--ink)}</style>
+<style data-st>
+.y-top select{max-width:100%}.y-add{margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}.y-add textarea{width:100%}
+.y-main{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:14px;align-items:start}
+.y-ph{display:flex;flex-direction:column;text-align:center;margin-bottom:8px}.y-ph b{font-family:"Abril Fatface",serif;font-weight:400;font-size:24px}.y-ph span{font-size:13px;color:var(--mut)}
+.y-poem{font-size:clamp(19px,2.3vw,23px);line-height:1.75;text-align:center;max-height:62vh;overflow:auto;background:light-dark(#fffdf7,#1a1420);border-radius:12px;padding:14px}
+.y-rec{position:sticky;top:70px}
+.y-stage{display:flex;align-items:center;justify-content:center;gap:18px;padding:10px 0}
+.y-lvl{width:14px;height:110px;border-radius:99px;background:var(--panel);display:flex;align-items:flex-end;overflow:hidden}.y-lvl i{display:block;width:100%;height:100%;background:linear-gradient(#c8263c,#f4c430 40%,#2f7d32);transform-origin:bottom;transform:scaleY(0);transition:transform .05s}
+.y-btn{width:120px;height:120px;border-radius:50%;border:6px solid #fff;background:radial-gradient(circle at 35% 30%,#ff5a6e,#c8263c 60%,#8e1022);color:#fff;font-size:42px;box-shadow:0 10px 30px rgba(200,38,60,.45),0 0 0 4px #c8263c}
+.y-btn.on{animation:yPulse 1.2s infinite;background:radial-gradient(circle at 35% 30%,#555,#1d1416)}
+@keyframes yPulse{50%{box-shadow:0 0 0 14px rgba(200,38,60,.15),0 0 0 4px #c8263c}}
+.y-time{font-size:30px;font-weight:800;min-width:92px;font-variant-numeric:tabular-nums}.y-time.over{color:#c8263c}
+.y-fon{border-top:1px solid var(--line);margin-top:10px;padding-top:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.y-fon p{flex-basis:100%;margin:0}.y-sw{display:flex;align-items:center;gap:6px}.y-sw input{width:20px;height:20px}
+.y-vol{display:flex;align-items:center;gap:6px}.y-up{cursor:pointer;text-decoration:none}
+.y-res{margin-top:14px;border-top:6px solid var(--red)}
+.y-rh{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.y-ring{width:110px;height:110px;flex:none;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p)*1%),var(--line) 0);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative}
+.y-ring::before{content:'';position:absolute;inset:10px;border-radius:50%;background:var(--bg)}.y-ring b,.y-ring span{position:relative}.y-ring b{font-size:36px;line-height:1}.y-ring span{font-size:12px;color:var(--mut)}
+.y-k{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin:14px 0}
+.y-ki{background:var(--panel);border-radius:12px;padding:10px 12px}.y-kh{display:flex;justify-content:space-between}.y-kh span{font-weight:800}
+.y-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0}.y-bar i{display:block;height:100%}
+.y-ki p{margin:0}
+.y-gr{width:100%;height:120px;background:var(--panel);border-radius:12px}.y-lg{display:flex;gap:14px;font-size:12px;color:var(--mut);margin-top:4px}.y-lg i{display:inline-block;width:12px;height:4px;border-radius:2px;margin-right:4px;vertical-align:middle}
+.y-jury{margin-top:12px}.y-jv{display:flex;gap:4px}.y-jv button{min-height:38px;min-width:42px;padding:0}.y-jv button.on{background:var(--red);color:#fff;border-color:var(--red)}.y-jt{font-size:18px}
+.y-sh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.y-ab{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}
+.y-list{list-style:none;padding:0;margin:10px 0 0;max-height:360px;overflow:auto}.y-list li{display:flex;gap:6px;align-items:center;border-bottom:1px solid var(--line);padding:4px 0}.y-list li.on{background:var(--panel);border-radius:10px}
+.y-li{flex:1;display:flex;gap:10px;align-items:center;text-align:left;border:0;background:none}.y-li>span:last-child{display:flex;flex-direction:column}
+.y-sc{width:40px;height:40px;border-radius:50%;color:#fff;display:grid;place-items:center;font-weight:800;flex:none}
+.y-list button[data-yplay],.y-list button[data-ydel]{min-width:40px;padding:0}
+.y-gun ul{margin:8px 0 0}
+@media(max-width:800px){.y-main{grid-template-columns:1fr}.y-rec{position:static}.y-poem{max-height:none}}
+</style>
+<style data-st>.y-up{background:var(--bg)!important;color:var(--ink)!important;border:1.5px solid var(--line)!important;border-radius:10px;padding:8px 14px;font-weight:700}</style>
 </head>
 <body>
 <div id="splash" class="hide" role="dialog" aria-modal="true" aria-label="Hoş geldin">
@@ -961,6 +996,7 @@ body.siir .hero{background:#0d1033}
 <section id="s_diksiyon"><div id="s_diksiyonBody"></div></section>
 <section id="s_degerlendir"><div id="s_degerlendirBody"></div></section>
 <section id="s_yol"><div id="s_yolBody"></div></section>
+<section id="s_yarisma"><div id="s_yarismaBody"></div></section>
 <section id="etablo"><div id="etabloBody"></div></section>
 <section id="canta"><div id="cantaBody"></div></section>
 <section id="gonder"><div id="gonBody"></div></section>
@@ -1043,7 +1079,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const mmss=s=>{s=Math.max(0,Math.round(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
-const GK=['progMode','progStart','flexUnits','flexPos','weekOv','progSel','yol','gyol'];const BK=['siirAdim','siirAnla','ezLv','ezSel','siirDeg','syStart','team','gruplar','uyelik','aktifGrup','yok','yokCur','pas','pasSel','kurum','dinleti','siirKoro','siirEk','siirIs','siirKy','sPoem','sunucu','benAd','sonPaket','ekipListe','geldim','sunSon','sunTest'];
+const GK=['progMode','progStart','flexUnits','flexPos','weekOv','progSel','yol','gyol'];const BK=['yarKy','yarEk','yarSel','yarLim','siirAdim','siirAnla','ezLv','ezSel','siirDeg','syStart','team','gruplar','uyelik','aktifGrup','yok','yokCur','pas','pasSel','kurum','dinleti','siirKoro','siirEk','siirIs','siirKy','sPoem','sunucu','benAd','sonPaket','ekipListe','geldim','sunSon','sunTest'];
 const bolNow=()=>{try{return JSON.parse(localStorage.getItem('sahneTozu.bolum'))==='siir'?'siir':'tiyatro'}catch(e){return 'tiyatro'}};
 const nk=k=>{const sp=bolNow()==='siir';const base=(sp&&BK.includes(k)?'siir.':'')+k;if(!GK.includes(k))return base;let g=sp?'s1':'g1';try{g=JSON.parse(localStorage.getItem('sahneTozu.'+(sp?'siir.':'')+'aktifGrup'))||g}catch(e){}return base+'@'+g};
 const load=(k,d)=>{try{let v=localStorage.getItem('sahneTozu.'+nk(k));if(v==null&&nk(k).endsWith('@g1'))v=localStorage.getItem('sahneTozu.'+k);return v?JSON.parse(v):d}catch(e){return d}};
@@ -4939,6 +4975,119 @@ HUBS.s_ekip.subs.splice(HUBS.s_ekip.subs.indexOf('s_dinleti'),0,'s_yol');
 S_TABS.ogretmen.push(...NEWV.map(v=>[v]));S_TABS.ogrenci.push(['s_calis'],['s_hazir'],['s_anla'],['s_ezber'],['s_diksiyon'],['s_degerlendir'],['s_koro']);
 Object.assign(RENDER,{s_calis:calisRender,s_hazir:()=>hubRender('s_hazir'),s_anla:anlaRender,s_ezber:ezRender,s_diksiyon:dikRender,s_degerlendir:degRender,s_yol:yolRender});
 document.addEventListener('change',e=>{const t=e.target;if(['sAnSel','sEzSel'].includes(t.id)){sPoem=t.value;save('sPoem',sPoem);ezShow.clear();RENDER[t.id==='sAnSel'?'s_anla':'s_ezber']()}});
+
+/* ---------- YARIŞMA HAZIRLIĞI ---------- */
+/* IndexedDB: ses kayıtları ve yüklenen fon müzikleri */
+const IDB=(()=>{let dbp=null;const open=()=>dbp||(dbp=new Promise((ok,no)=>{try{const r=indexedDB.open('sahneTozuSes',1);r.onupgradeneeded=()=>r.result.createObjectStore('b');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}catch(e){no(e)}}));
+const tx=async(m,f)=>{const db=await open();return new Promise((ok,no)=>{const t=db.transaction('b',m);const st=t.objectStore('b');const r=f(st);t.oncomplete=()=>ok(r&&r.result);t.onerror=()=>no(t.error)})};
+return{put:(k,v)=>tx('readwrite',s=>s.put(v,k)),get:k=>tx('readonly',s=>s.get(k)),del:k=>tx('readwrite',s=>s.delete(k))}})();
+const yarEk=()=>{const a=load('yarEk',[]);return Array.isArray(a)?a:[]};
+const yarPoems=()=>{const b=allPoems();yarEk().forEach(p=>{if(!b.find(x=>x.id===p.id))b.push(p)});return b};
+const yarPoem=()=>{const ps=yarPoems();return ps.find(p=>p.id===load('yarSel',''))||ps.find(p=>p.id===sPoem)||ps[0]||null};
+const yarAll=()=>load('yarKy',{});
+const yarTakes=pid=>(yarAll()[pid]||[]);
+const yarSaveTakes=(pid,a)=>{const A=yarAll();A[pid]=a;save('yarKy',A)};
+/* ---- fon müziği üretici ---- */
+const FON={coskun:['Coşkulu','Kahramanlık şiirleri için davul vuruşlu, yükselen tını'],huzun:['Hüzünlü','Lirik ve hüzünlü şiirler için yavaş, yumuşak tını'],tasavvuf:['Tasavvufi','Ney benzeri ezgi ve sürekli dem sesi'],halk:['Halk ezgisi','Bağlama benzeri tını ve hafif ritim'],sakin:['Sakin','Divan şiiri ve düşünceli şiirler için sade arpej']};
+const fonFor=p=>!p?'sakin':p.tur==='Kahramanlık'?'coskun':p.tur==='Tasavvufi'?'tasavvuf':p.tur==='Halk şiiri'?'halk':p.tur==='Divan şiiri'?'sakin':'huzun';
+const mf=n=>440*Math.pow(2,(n-69)/12);
+let fon=null;
+const fonStart=(mood,c,dest)=>{fonStop();const out=c.createGain();out.gain.value=0;const vol=load('fonVol',.35);out.gain.linearRampToValueAtTime(vol,c.currentTime+2.5);out.connect(c.destination);if(dest)out.connect(dest);
+const st={mood,c,out,next:c.currentTime+.1,step:0,nodes:new Set(),timer:null,user:null};fon=st;
+if(mood.startsWith('user:')){IDB.get(mood).then(b=>{if(!b||fon!==st)return;const a=new Audio(URL.createObjectURL(b));a.loop=true;a.crossOrigin='anonymous';const src=c.createMediaElementSource(a);src.connect(out);a.play().catch(()=>{});st.user=a}).catch(()=>{});return st}
+const note=(t,f,d,type,g,opt={})=>{const o=c.createOscillator(),gn=c.createGain();o.type=type;o.frequency.setValueAtTime(f,t);if(opt.vib){const l=c.createOscillator(),lg=c.createGain();l.frequency.value=5.2;lg.gain.value=f*.012;l.connect(lg).connect(o.frequency);l.start(t);l.stop(t+d+.1)}
+const a=opt.a||.02,r=opt.r||d*.6;gn.gain.setValueAtTime(0,t);gn.gain.linearRampToValueAtTime(g,t+a);gn.gain.setTargetAtTime(0,t+Math.max(a,d-r),r/3);let n=o;if(opt.lp){const fl=c.createBiquadFilter();fl.type='lowpass';fl.frequency.value=opt.lp;o.connect(fl);n=fl}n.connect(gn).connect(out);o.start(t);o.stop(t+d+1);st.nodes.add(o);o.onended=()=>st.nodes.delete(o)};
+const noise=(t,d,g,fq)=>{const len=Math.floor(c.sampleRate*d),bf=c.createBuffer(1,len,c.sampleRate),ch=bf.getChannelData(0);for(let i=0;i<len;i++)ch[i]=(Math.random()*2-1)*Math.pow(1-i/len,3);const s=c.createBufferSource();s.buffer=bf;const f=c.createBiquadFilter();f.type='bandpass';f.frequency.value=fq;const gn=c.createGain();gn.gain.value=g;s.connect(f).connect(gn).connect(out);s.start(t)};
+const pad=(t,ns,d,g)=>ns.forEach(n=>{note(t,mf(n),d,'sawtooth',g,{a:d*.35,r:d*.5,lp:900});note(t,mf(n)*1.005,d,'triangle',g*.8,{a:d*.35,r:d*.5})});
+const P={
+coskun:{bt:.62,len:16,f:(t,i)=>{const ch=[[50,57,62,65],[46,53,58,62],[48,55,60,64],[45,52,57,61]][Math.floor(i/4)%4];if(i%4===0)pad(t,ch,2.6,.03);note(t,mf(ch[0]-12),.5,'sine',.22,{a:.005,r:.4});if(i%2===0)noise(t,.25,.5,90);if(i%4===2)noise(t,.18,.25,1800)}},
+huzun:{bt:.9,len:16,f:(t,i)=>{const ch=[[57,60,64],[53,57,60],[48,52,55],[55,59,62]][Math.floor(i/4)%4];if(i%4===0){pad(t,ch,3.8,.028);note(t,mf(ch[0]-12),3.5,'sine',.12,{a:.4,r:2})}const m=[76,74,72,71,72,69,67,69][i%8];if(i%2===0)note(t,mf(m),1.6,'sine',.05,{a:.05,r:1.2})}},
+tasavvuf:{bt:.75,len:16,f:(t,i)=>{if(i%8===0){note(t,mf(50),6.5,'sawtooth',.03,{a:1.5,r:3,lp:500});note(t,mf(57),6.5,'sine',.04,{a:1.5,r:3})}const sc=[62,63,66,67,69,70,72,74];const ph=[0,1,2,3,4,3,2,1,2,4,5,4,3,2,1,0][i%16];if(i%2===0)note(t,mf(sc[ph]+12),1.4,'sine',.07,{a:.18,r:.9,vib:1});if(i%8===4)noise(t,.3,.18,120)}},
+halk:{bt:.32,len:32,f:(t,i)=>{if(i%16===0)note(t,mf(45),5.2,'sawtooth',.02,{a:.3,r:2,lp:400});const sc=[69,70,72,74,76,77,79];const pat=[0,2,4,2,1,2,0,-1,0,2,3,4,3,2,1,0];const k=pat[i%16];if(k>=0)note(t,mf(sc[k]),.45,'square',.035,{a:.003,r:.35,lp:2200});if(i%4===0)noise(t,.12,.35,200);if(i%4===2)noise(t,.08,.15,2500)}},
+sakin:{bt:.55,len:16,f:(t,i)=>{const ch=[[60,64,67,72],[57,60,64,69],[53,57,60,65],[55,59,62,67]][Math.floor(i/4)%4];note(t,mf(ch[i%4]),1.8,'triangle',.07,{a:.005,r:1.4});if(i%4===0)note(t,mf(ch[0]-12),3.2,'sine',.1,{a:.02,r:2.4})}}};
+const pp=P[mood]||P.sakin;const tick=()=>{if(fon!==st)return;while(st.next<c.currentTime+.4){pp.f(st.next,st.step);st.step=(st.step+1)%pp.len;st.next+=pp.bt}st.timer=setTimeout(tick,120)};tick();return st};
+const fonStop=()=>{const s=fon;if(!s)return;fon=null;clearTimeout(s.timer);const c=s.c;try{s.out.gain.cancelScheduledValues(c.currentTime);s.out.gain.setValueAtTime(s.out.gain.value,c.currentTime);s.out.gain.linearRampToValueAtTime(0,c.currentTime+1.2)}catch(e){}setTimeout(()=>{s.nodes.forEach(o=>{try{o.stop()}catch(e){}});if(s.user){s.user.pause();URL.revokeObjectURL(s.user.src)}try{s.out.disconnect()}catch(e){}},1400)};
+/* ---- kayıt ve analiz ---- */
+let yRec=null,yLast=null,yAudUrl=null;
+const pitchOf=(buf,sr)=>{const n=buf.length;let best=0,bl=0;const minL=Math.floor(sr/420),maxL=Math.floor(sr/70);let e0=0;for(let i=0;i<n;i++)e0+=buf[i]*buf[i];if(e0<1e-4)return 0;for(let l=minL;l<=maxL;l+=1){let s=0;for(let i=0;i+l<n;i+=2)s+=buf[i]*buf[i+l];if(s>best){best=s;bl=l}}return best/(e0/2)>.3?sr/bl:0};
+const yStart=async()=>{let st;try{st=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:false,autoGainControl:false}})}catch(e){toast('Mikrofona izin verilmedi. Tarayıcı ayarlarından izin ver.',4000);return}
+const c=ac();const src=c.createMediaStreamSource(st),an=c.createAnalyser();an.fftSize=2048;src.connect(an);const mix=c.createMediaStreamDestination();src.connect(mix);
+const useFon=load('fonOn',false);if(useFon)fonStart(load('fonMood','')||fonFor(yarPoem()),c,mix);
+let mr=null,chunks=[];try{mr=new MediaRecorder(mix.stream);mr.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};mr.start(500)}catch(e){}
+const buf=new Float32Array(an.fftSize),fr=[],t0=performance.now();
+yRec={st,an,mr,chunks,fr,t0,iv:setInterval(()=>{an.getFloatTimeDomainData(buf);let s=0;for(const v of buf)s+=v*v;const r=Math.sqrt(s/buf.length);fr.push([r,r>.012?pitchOf(buf,c.sampleRate):0]);const L=$('yLvl');if(L)L.style.transform='scaleY('+Math.min(1,r*6)+')';const sec=(performance.now()-t0)/1000;const T=$('yTime');if(T)T.textContent=mmss(Math.floor(sec));const lim=load('yarLim',0);if(lim&&T)T.classList.toggle('over',sec>lim);if(sec>600)yStop()},50)};yarRender()};
+const yStop=()=>{const r=yRec;if(!r)return;clearInterval(r.iv);yRec=null;fonStop();const fin=async blob=>{r.st.getTracks().forEach(t=>t.stop());const p=yarPoem();const m=yAnalyze(r.fr,p);const id='t'+Date.now().toString(36);if(blob&&blob.size){try{await IDB.put('yar:'+id,blob)}catch(e){}}
+const take=Object.assign({id,t:new Date().toISOString(),fon:load('fonOn',false)?(load('fonMood','')||fonFor(p)):''},m);if(p){const a=yarTakes(p.id);a.push(take);yarSaveTakes(p.id,a.slice(-40))}yLast=take;yarRender();setTimeout(()=>{const x=$('yRes');if(x)x.scrollIntoView({behavior:'smooth',block:'start'})},80)};
+if(r.mr&&r.mr.state!=='inactive'){r.mr.onstop=()=>fin(new Blob(r.chunks,{type:r.mr.mimeType||'audio/webm'}));r.mr.stop()}else fin(null)};
+const yAnalyze=(fr,p)=>{const F=.05,a=fr.map(x=>x[0]),srt=[...a].sort((x,y)=>x-y),noise=srt[Math.floor(a.length*.1)]||0,peak=srt[Math.floor(a.length*.95)]||0,th=noise+(peak-noise)*.18;
+const on=a.map(x=>x>th);let f0=on.indexOf(true),f1=on.lastIndexOf(true);if(f0<0){f0=0;f1=a.length-1}const pauses=[];let run=0,voiced=0;for(let i=f0;i<=f1;i++){if(on[i]){if(run>=7)pauses.push(run*F);run=0;voiced++}else run++}
+const dur=(f1-f0+1)*F,vr=a.slice(f0,f1+1).filter((x,i)=>on[f0+i]);const mean=vr.reduce((s,x)=>s+x,0)/Math.max(1,vr.length);
+const win=[];for(let i=0;i<vr.length;i+=20){const w=vr.slice(i,i+20);if(w.length>10)win.push(w.reduce((s,x)=>s+x,0)/w.length)}const wm=win.reduce((s,x)=>s+x,0)/Math.max(1,win.length);const cv=win.length>2?Math.sqrt(win.reduce((s,x)=>s+(x-wm)**2,0)/win.length)/wm:0;
+const q=Math.max(1,Math.floor(vr.length/4)),first=vr.slice(0,q).reduce((s,x)=>s+x,0)/q,last=vr.slice(-q).reduce((s,x)=>s+x,0)/q,drop=first?1-last/first:0;
+const ps=fr.slice(f0,f1+1).map(x=>x[1]).filter(x=>x>0).map(x=>12*Math.log2(x/110));let st=0;if(ps.length>10){const md=[...ps].sort((x,y)=>x-y)[Math.floor(ps.length/2)];const ok=ps.filter(x=>Math.abs(x-md)<12);const m2=ok.reduce((s,x)=>s+x,0)/ok.length;st=Math.sqrt(ok.reduce((s,x)=>s+(x-m2)**2,0)/ok.length)}
+const hs=p?poemHece(p)/Math.max(1,dur-pauses.reduce((s,x)=>s+x,0)*.5):0;const lp=pauses.filter(x=>x>1.6).length;const ap=pauses.length?pauses.reduce((s,x)=>s+x,0)/pauses.length:0;
+const env=[];const step=Math.max(1,Math.floor((f1-f0+1)/120));for(let i=f0;i<=f1;i+=step){const sl=fr.slice(i,i+step);env.push([+(sl.reduce((s,x)=>s+x[0],0)/sl.length).toFixed(4),Math.round((sl.find(x=>x[1])||[0,0])[1])])}
+const lim=load('yarLim',0),mk=p?Object.keys(mkGet(p.id).d).length:0;
+const S={};S.sure=lim?(dur<=lim?100:Math.max(0,100-(dur-lim)/lim*300)):100;S.hiz=hs?Math.max(0,100-Math.max(0,Math.abs(hs-2.9)-.4)*70):70;S.durak=Math.max(0,Math.min(100,(mk?100-Math.abs(pauses.length-mk)/Math.max(1,mk)*80:pauses.length>=Math.max(2,(p?p.l.filter(x=>x.trim()).length:4)*.6)?95:60)-lp*12));S.guc=mean>.12?100:mean>.06?75:mean>.03?50:25;S.tutarlik=Math.max(0,Math.min(100,110-cv*120-Math.max(0,drop-.25)*120));S.ton=st?(st<1.4?35:st<2.2?65:st<6?100:80):50;
+const score=Math.round(S.sure*.12+S.hiz*.18+S.durak*.2+S.guc*.15+S.tutarlik*.15+S.ton*.2);
+const short=!!(p&&dur<poemSec(p)*.35);if(short){S.hiz=0;S.durak=Math.min(S.durak,40)}const score2=short?Math.min(score,40):score;
+return{short,dur:+dur.toFixed(1),hs:short?0:+hs.toFixed(2),pz:pauses.length,ap:+ap.toFixed(2),lp,mean:+mean.toFixed(4),cv:+cv.toFixed(2),drop:+drop.toFixed(2),st:+st.toFixed(2),S,score:score2,env}};
+const YK=[['sure','Süre'],['hiz','Hız'],['durak','Duraklar'],['guc','Ses gücü'],['tutarlik','Tutarlılık'],['ton','Tonlama']];
+const yTip=(k,t)=>{const lim=load('yarLim',0);switch(k){
+case 'sure':return lim?(t.dur<=lim?'Süre sınırının içindesin ('+mmss(Math.round(t.dur))+' / '+mmss(lim)+').':'Süreyi '+Math.round(t.dur-lim)+' sn aştın. Duraklarını kısaltmadan hızını biraz artır.'):'Süre: '+mmss(Math.round(t.dur))+'. Yarışmanın süre sınırını yukarıdan seçebilirsin.';
+case 'hiz':return t.short?'Kayıt şiirin tahmini süresine göre çok kısa. Şiirin tamamını okuduysan daha yavaş oku; yarıda kestiysen baştan dene.':!t.hs?'Hız ölçülemedi.':t.hs>3.6?'Hızlı okudun ('+t.hs.toFixed(1).replace('.',',')+' hece/sn). Jüri her kelimeyi duymak ister; yavaşla.':t.hs<2.2?'Ağır okudun ('+t.hs.toFixed(1).replace('.',',')+' hece/sn). Akış kopuyor; dizeleri bağla.':'Hızın ideal aralıkta ('+t.hs.toFixed(1).replace('.',',')+' hece/sn).';
+case 'durak':return t.lp?t.lp+' kez 1,5 saniyeden uzun sustun. Ezberde takıldıysan o yeri işaretle ve çalış.':t.pz<3?'Çok az durdun ('+t.pz+'). Virgül ve dize sonlarında sus; sessizlik de şiirdir.':'Duraklar yerinde ('+t.pz+' durak, ortalama '+t.ap.toFixed(1).replace('.',',')+' sn).';
+case 'guc':return t.S.guc>=90?'Sesin güçlü ve salonu doldurur.':t.S.guc>=70?'Ses gücün iyi; salonun arka sırası için biraz daha aç.':'Sesin kısık. Karından nefes alıp sesi ileri gönder.';
+case 'tutarlik':return t.drop>.35?'Sona doğru sesin %'+Math.round(t.drop*100)+' düştü. Son dizeler en güçlü olmalı; nefesini sona sakla.':t.cv>.55?'Ses gücün çok iniş çıkış yapıyor. Bilinçli vurgular dışında dengeli kal.':'Sesin baştan sona dengeli.';
+case 'ton':return !t.st?'Tonlama ölçülemedi; mikrofona biraz daha yakın oku.':t.st<1.4?'Okuman tekdüze. Soru, ünlem ve önemli kelimelerde sesini yükselt-alçalt.':t.st<2.2?'Tonlama var ama sınırlı; duygu geçişlerinde ses rengini daha belirgin değiştir.':t.st<6?'Tonlaman canlı ve çeşitli.':'Ses yükseklik değişimlerin çok sert; bağırma hissi vermemeye dikkat.'}};
+const yGraph=t=>{const e=t.env||[];if(e.length<3)return'';const W=600,H=120,mx=Math.max(...e.map(x=>x[0]),.01);const ps=e.map(x=>x[1]).filter(Boolean),pmin=Math.min(...ps,90),pmax=Math.max(...ps,300);
+const area='M0 '+H+' '+e.map((x,i)=>'L'+(i/(e.length-1)*W).toFixed(1)+' '+(H-x[0]/mx*H*.9).toFixed(1)).join(' ')+' L'+W+' '+H+'Z';
+let pl='',pen=false;e.forEach((x,i)=>{if(x[1]){const y=(H-((Math.log(x[1])-Math.log(pmin))/(Math.log(pmax)-Math.log(pmin)||1))*H*.8-H*.1).toFixed(1);pl+=(pen?'L':'M')+(i/(e.length-1)*W).toFixed(1)+' '+y+' ';pen=true}else pen=false});
+return '<svg viewBox="0 0 '+W+' '+H+'" class="y-gr" preserveAspectRatio="none" role="img" aria-label="Ses gücü ve ses yüksekliği grafiği"><path d="'+area+'" fill="color-mix(in srgb,var(--tq) 30%,transparent)" stroke="var(--tq)" stroke-width="1.5"/><path d="'+pl+'" fill="none" stroke="#c8263c" stroke-width="2.5" stroke-linejoin="round"/></svg><div class="y-lg"><span><i style="background:var(--tq)"></i>ses gücü</span><span><i style="background:#c8263c"></i>ses yüksekliği (tonlama)</span></div>'};
+/* ---- görünüm ---- */
+let yAdd=false;
+const yarRender=()=>{const el=$('s_yarismaBody');if(!el)return;const p=yarPoem(),ps=yarPoems(),tk=p?yarTakes(p.id):[],lim=load('yarLim',0),fonOn=load('fonOn',false),mood=load('fonMood','')||fonFor(p),ups=load('fonUps',[]);
+let h=vhead(TILE.s_yarisma[2],'Yarışma hazırlığı','Şiirini istediğin kadar oku ve kaydet. Her okumadan sonra süre, hız, durak, ses gücü, tutarlılık ve tonlama için ayrıntılı dönüt alırsın. Kendi sesinden dinle, ilk okumanla en iyisini karşılaştır.');
+h+='<div class="card y-top"><div class="row" style="align-items:flex-end"><label class="small" style="flex:1">Yarışma şiiri<select id="ySel">'+ps.map(x=>'<option value="'+esc(x.id)+'"'+(p&&x.id===p.id?' selected':'')+'>'+esc(x.ad)+' · '+esc(x.sair)+'</option>').join('')+'</select></label><button id="yAddB">+ Şiir yükle</button><label class="small">Süre sınırı<select id="yLim">'+[[0,'Yok'],[120,'2 dk'],[180,'3 dk'],[240,'4 dk'],[300,'5 dk'],[420,'7 dk']].map(([v,t])=>'<option value="'+v+'"'+(v===lim?' selected':'')+'>'+t+'</option>').join('')+'</select></label></div>'+
+(yAdd||!ps.length?'<div class="y-add"><div class="grid2"><label class="small">Başlık<input id="yaA" maxlength="90"></label><label class="small">Şair<input id="yaS" maxlength="60"></label></div><label class="small">Şiir metni (her dize bir satır, kıtalar arası boş satır)<textarea id="yaT" rows="8"></textarea></label><div class="row"><button class="pri" id="yaSave">Şiiri kaydet</button>'+(ps.length?'<button id="yaX">Vazgeç</button>':'')+'</div></div>':'')+'</div>';
+if(!p){el.innerHTML=h;return}
+const best=tk.reduce((b,x)=>!b||x.score>b.score?x:b,null),totalSec=tk.reduce((s,x)=>s+x.dur,0);
+h+='<div class="y-main"><div class="card y-poem-c"><div class="y-ph"><b>'+esc(p.ad)+'</b><span>'+esc(p.sair)+' · '+esc(olcuInfo(p))+' · ~'+mmss(poemSec(p))+'</span></div><div class="y-poem">'+p.l.map(l=>l.trim()?'<div>'+esc(l)+'</div>':'<br>').join('')+'</div></div>'+
+'<div class="card y-rec"><div class="y-stage"><div class="y-lvl"><i id="yLvl"></i></div><button class="y-btn'+(yRec?' on':'')+'" id="yRecB" aria-label="'+(yRec?'Kaydı bitir':'Kaydet')+'"><span>'+(yRec?'■':'●')+'</span></button><div class="y-time" id="yTime">'+(yRec?'0:00':'Hazır')+'</div></div><p class="small" style="text-align:center">'+(yRec?'Okuyorsun... Bitince düğmeye bas.':'Düğmeye bas, iki saniye bekle, şiirin adını ve şairini söyleyerek başla.')+'</p>'+
+'<div class="y-fon"><label class="y-sw"><input type="checkbox" id="fonOn"'+(fonOn?' checked':'')+'> <b>Fon müziği</b></label><select id="fonMood"'+(fonOn?'':' disabled')+'>'+Object.entries(FON).map(([k,v])=>'<option value="'+k+'"'+(k===mood?' selected':'')+'>'+v[0]+(k===fonFor(p)?' (önerilen)':'')+'</option>').join('')+ups.map(u=>'<option value="'+esc(u.k)+'"'+(u.k===mood?' selected':'')+'>♪ '+esc(u.ad)+'</option>').join('')+'</select><button id="fonTry"'+(fonOn?'':' disabled')+'>'+(fon&&!yRec?'■ Durdur':'▶ Dinle')+'</button><label class="small y-vol">Ses <input type="range" id="fonVol" min="0.05" max="0.8" step="0.05" value="'+load('fonVol',.35)+'"'+(fonOn?'':' disabled')+'></label><label class="hbtn2 y-up">Müzik yükle<input type="file" id="fonUp" accept="audio/*" hidden></label><p class="small">'+(FON[mood]?FON[mood][1]+'. Uygulama bu müziği kendisi üretir; telif sorunu yoktur.':'Yüklediğin müzik. Yarışmada kullanım izni öğretmenin sorumluluğundadır.')+' Kayıtta ses ve müzik birlikte saklanır. Müzikle okurken kulaklık takarsan dönüt daha doğru olur.</p></div></div></div>';
+const t=yLast&&tk.find(x=>x.id===yLast.id)?yLast:tk[tk.length-1];
+if(t){const C=t.score>=80?'#2f7d32':t.score>=60?'#b8860b':'#c8263c';
+h+='<div class="card y-res" id="yRes"><div class="y-rh"><div class="y-ring" style="--p:'+t.score+';--c:'+C+'"><b>'+t.score+'</b><span>puan</span></div><div><h3>'+(t===tk[tk.length-1]?'Son okuman':'Seçili okuma')+'</h3><p class="small">'+fmtLong(t.t)+' · '+mmss(Math.round(t.dur))+(t.fon?' · fon: '+esc((FON[t.fon]||['yüklenen müzik'])[0]):'')+'</p><div class="row"><button class="pri" data-yplay="'+t.id+'">▶ Kendi sesinden dinle</button><button data-yfav="'+t.id+'">'+(t.fav?'★ En iyim':'☆ En iyim yap')+'</button></div><audio id="yAud" controls hidden></audio></div></div>'+
+'<div class="y-k">'+YK.map(([k,n])=>{const v=Math.round(t.S[k]);return '<div class="y-ki"><div class="y-kh"><b>'+n+'</b><span>'+v+'</span></div><div class="y-bar"><i style="width:'+v+'%;background:'+(v>=80?'#2f7d32':v>=60?'#b8860b':'#c8263c')+'"></i></div><p class="small">'+yTip(k,t)+'</p></div>'}).join('')+'</div>'+yGraph(t)+
+'<details class="y-jury"><summary><b>Jüri gözüyle puanla</b> <span class="small">(öğretmen ya da öğrencinin kendisi; dinledikten sonra)</span></summary>'+JURY.map(([k,n,q])=>'<div class="dg-k"><div><b>'+n+'</b><span class="small">'+q+'</span></div><div class="y-jv">'+[2,4,6,8,10].map(v=>'<button class="'+((t.jury&&t.jury[k])>=v?'on':'')+'" data-yj="'+k+'" data-yjv="'+v+'" data-yt="'+t.id+'">'+v+'</button>').join('')+'</div></div>').join('')+'<p class="y-jt">Jüri toplamı: <b>'+(t.jury?Object.values(t.jury).reduce((s,x)=>s+x,0):0)+'</b> / 50</p><label class="small">Not<input data-ynote="'+t.id+'" value="'+esc(t.note||'')+'" placeholder="Örn. 2. kıtada vurgu kayıyor."></label></details></div>'}
+if(tk.length){const first=tk[0];
+h+='<div class="card"><div class="y-sh"><h3>Okumalarım</h3><span class="small">'+tk.length+' okuma · toplam '+mmss(Math.round(totalSec))+' pratik</span></div>'+(tk.length>1?'<div class="y-ab"><button data-yplay="'+first.id+'">▶ İlk okuma ('+first.score+')</button>'+(best&&best.id!==first.id?'<button class="pri" data-yplay="'+best.id+'">▶ En iyi okuma ('+best.score+')</button>':'')+'</div>'+ySpark(tk):'')+
+'<ul class="y-list">'+tk.slice().reverse().map((x,i)=>'<li class="'+(t&&x.id===t.id?'on':'')+'"><button class="y-li" data-ysel="'+x.id+'"><span class="y-sc" style="background:'+(x.score>=80?'#2f7d32':x.score>=60?'#b8860b':'#c8263c')+'">'+x.score+'</span><span><b>'+(tk.length-i)+'. okuma'+(x.fav?' ★':'')+'</b><span class="small">'+new Date(x.t).toLocaleString('tr-TR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+' · '+mmss(Math.round(x.dur))+'</span></span></button><button data-yplay="'+x.id+'" aria-label="Dinle">▶</button><button data-ydel="'+x.id+'" aria-label="Sil">✕</button></li>').join('')+'</ul></div>'}
+h+='<details class="card y-gun"><summary><b>Yarışma günü kontrol listesi</b></summary><ul>'+['Sabah ses ısınması ve diksiyon rutini (Hazırlan kapısı).','Oda sıcaklığında su; süt ürünleri ve soğuk içecekten kaçın.','Sade, rahat ve düzgün kıyafet.','Sahneye sakin yürü, jüriyi selamla, iki saniye bekle.','Şiirin adını ve şairini net söyleyerek başla.','Göz temasını salonun farklı bölgelerine dağıt.','Süre sınırını aşma; prova süren elinde olsun.','Bitince iki saniye bekle, selamla ve sakince çık.'].map(x=>'<li>'+x+'</li>').join('')+'</ul></details>';
+el.innerHTML=h};
+const JURY=[['ezber','Ezber','Takılmadan, akıcı'],['diksiyon','Diksiyon','Net, anlaşılır söyleyiş'],['ton','Vurgu ve tonlama','Anlamı taşıyan vurgu'],['yorum','Yorum ve duygu','Şiiri yaşatma'],['sahne','Sahne duruşu','Beden, göz teması, jest']];
+const ySpark=tk=>{const a=tk.map(x=>x.score),w=300,h=60;const pts=a.map((v,i)=>[(i/(a.length-1||1))*w,h-v/100*h]);return '<svg viewBox="-6 -6 '+(w+12)+' '+(h+12)+'" class="ky-sp"><path d="M0 '+(h-.8*h)+'H'+w+'" stroke="#2f7d32" stroke-dasharray="4 4" opacity=".5"/><polyline points="'+pts.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="var(--red)" stroke-width="3"/>'+pts.map(p=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="3.5" fill="var(--red)"/>').join('')+'</svg><p class="small">Puan gelişimin. Kesikli çizgi: 80 puan.</p>'};
+const yPlayTake=async id=>{const a=$('yAud');try{const b=await IDB.get('yar:'+id);if(!b){toast('Bu okumanın sesi bu cihazda yok.',3000);return}if(yAudUrl)URL.revokeObjectURL(yAudUrl);yAudUrl=URL.createObjectURL(b);if(a){a.src=yAudUrl;a.hidden=false;a.play().catch(()=>{})}else{const x=new Audio(yAudUrl);x.play()}}catch(e){toast('Ses açılamadı.',2500)}};
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||!b.closest('#s_yarismaBody'))return;const d=b.dataset,p=yarPoem();
+if(b.id==='yRecB'){yRec?yStop():yStart();return}
+if(b.id==='yAddB'){yAdd=!yAdd;yarRender();return}if(b.id==='yaX'){yAdd=false;yarRender();return}
+if(b.id==='yaSave'){const ad=$('yaA').value.trim(),l=$('yaT').value.replace(/\r/g,'').split('\n').map(x=>x.trim());while(l.length&&!l[l.length-1])l.pop();if(!ad||!l.filter(Boolean).length){toast('Başlık ve şiir metni gerekli.',2500);return}const ek=yarEk();const np={id:'sy:'+Date.now().toString(36),ad,sair:$('yaS').value.trim()||'Bilinmiyor',tur:'Lirik',olcu:'serbest',l,not:''};ek.push(np);save('yarEk',ek);save('yarSel',np.id);yAdd=false;yarRender();return}
+if(b.id==='fonTry'){if(fon){fonStop();b.textContent='▶ Dinle'}else{fonStart(load('fonMood','')||fonFor(p),ac());b.textContent='■ Durdur'}return}
+if(d.yplay){if(!$('yAud')){yLast=(p?yarTakes(p.id):[]).find(x=>x.id===d.yplay)||yLast;yarRender()}yPlayTake(d.yplay);return}
+if(d.ysel){yLast=yarTakes(p.id).find(x=>x.id===d.ysel);yarRender();$('yRes').scrollIntoView({behavior:'smooth'});return}
+if(d.yfav){const a=yarTakes(p.id);a.forEach(x=>{x.fav=x.id===d.yfav?!x.fav:false});yarSaveTakes(p.id,a);yLast=a.find(x=>x.id===d.yfav);yarRender();return}
+if(d.ydel){if(!confirm('Bu okuma silinsin mi?'))return;yarSaveTakes(p.id,yarTakes(p.id).filter(x=>x.id!==d.ydel));IDB.del('yar:'+d.ydel).catch(()=>{});if(yLast&&yLast.id===d.ydel)yLast=null;yarRender();return}
+if(d.yj){const a=yarTakes(p.id),x=a.find(z=>z.id===d.yt);if(!x)return;x.jury=x.jury||{};x.jury[d.yj]=+d.yjv;yarSaveTakes(p.id,a);yLast=x;const op=b.closest('details');yarRender();const nd=document.querySelector('#s_yarismaBody .y-jury');if(nd&&op)nd.open=true}});
+document.addEventListener('change',async e=>{const t=e.target;if(!t.closest||!t.closest('#s_yarismaBody'))return;
+if(t.id==='ySel'){save('yarSel',t.value);yLast=null;fonStop();yarRender();return}
+if(t.id==='yLim'){save('yarLim',+t.value);yarRender();return}
+if(t.id==='fonOn'){save('fonOn',t.checked);if(!t.checked)fonStop();yarRender();return}
+if(t.id==='fonMood'){save('fonMood',t.value);const was=!!fon;fonStop();if(was)setTimeout(()=>fonStart(t.value,ac()),300);yarRender();return}
+if(t.id==='fonUp'&&t.files&&t.files[0]){const f=t.files[0];if(f.size>25e6){toast('Dosya çok büyük (en çok 25 MB).',3000);return}const k='user:'+Date.now().toString(36);try{await IDB.put(k,f);const u=load('fonUps',[]);u.push({k,ad:f.name.replace(/\.[^.]+$/,'').slice(0,40)});save('fonUps',u.slice(-8));save('fonMood',k);save('fonOn',true);toast('Müzik yüklendi.',2500);yarRender()}catch(x){toast('Müzik kaydedilemedi.',3000)}}});
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='fonVol'){save('fonVol',+t.value);if(fon&&fon.out)fon.out.gain.setTargetAtTime(+t.value,fon.c.currentTime,.2)}if(t.dataset&&t.dataset.ynote&&t.closest('#s_yarismaBody')){const p=yarPoem();const a=yarTakes(p.id),x=a.find(z=>z.id===t.dataset.ynote);if(x){x.note=t.value;yarSaveTakes(p.id,a)}}});
+window.addEventListener('hashchange',()=>{if(location.hash!=='#s_yarisma'){if(fon&&!yRec)fonStop()}});
+TILE.s_yarisma=['Yarışma hazırlığı','Bol pratik: kaydet, dönüt al, kendi sesinden dinle, fon müziği',SV('#fff6e0',`<path d="M40 14h40v14q0 18-20 22q-20-4-20-22z" fill="#f4c430" stroke="#2a1208" stroke-width="2.5"/><path d="M40 20h-10q0 12 12 14M80 20h10q0 12-12 14" stroke="#2a1208" stroke-width="2.5" fill="none"/><rect x="52" y="50" width="16" height="8" fill="#b8860b"/><rect x="42" y="58" width="36" height="10" rx="2" fill="#8e5a2c" stroke="#2a1208" stroke-width="2"/><path d="M10 40q4-8 8 0t8 0M94 40q4-8 8 0t8 0" stroke="#c8263c" stroke-width="2.5" fill="none" stroke-linecap="round"/>`)];
+SUBNAME.s_yarisma='Yarışma hazırlığı';VIEWS.push('s_yarisma');HUBS.s_atolye.subs.splice(1,0,'s_yarisma');HUB_OF.s_yarisma='s_atolye';S_TABS.ogretmen.push(['s_yarisma']);S_TABS.ogrenci.push(['s_yarisma']);RENDER.s_yarisma=yarRender;
 
 window.__siirHome=()=>{if(getMode()==='ogretmen')siirHome()};
 applyBolum();
