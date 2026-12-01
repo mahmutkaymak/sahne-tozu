@@ -4278,7 +4278,7 @@ const toast=(msg,ms)=>{let t=$('toast');if(!t){t=document.createElement('div');t
 /* receive */
 const alCheck=()=>{const h=location.hash;if(!h.startsWith('#al='))return false;const go=v=>history.replaceState(null,'',location.pathname+location.search+'#'+v);let p=null;try{p=b64d(decodeURIComponent(h.slice(4)))}catch(e){}
 if(!p||!p.id){go('sahne');toast('Bağlantı okunamadı. Öğretmeninden yeniden göndermesini iste.',7000);return true}
-const c=canta(),known=c.some(x=>x.id===p.id);if(!known){p.al=new Date().toISOString();delete p.gor;c.push(p);save('canta',c)}if((p.bl||'tiyatro')!==bolNow()){try{setBolum(p.bl||'tiyatro')}catch(e){}}
+const c=canta(),known=c.some(x=>x.id===p.id);if(!known){p.al=new Date().toISOString();delete p.gor;c.push(p);save('canta',c)}if((p.bl||'tiyatro')!==bolNow()||!localStorage.getItem('sahneTozu.bolum')){try{setBolum(p.bl||'tiyatro')}catch(e){}}
 const n=pkItems(p).length;go('canta');
 toast(known?'Bu paket zaten çantanda.':'<b>Çantana yeni paket geldi</b><br>'+esc(p.b||'Öğretmenden')+' · '+n+' içerik',6500);
 if(getMode()==='ogretmen')toast('Paket bu cihaza kaydedildi. Öğrenci modunda Çantam bölümünde görünür.',6500);
