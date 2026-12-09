@@ -939,7 +939,7 @@ main>section{position:relative}
 .imza-ft{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding:22px 16px calc(26px + env(safe-area-inset-bottom));margin-top:30px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
 .imza-ft svg{width:38px;height:24px;color:var(--ink)}.imza-ad{font-family:"Abril Fatface",serif;font-weight:400;font-size:16px;color:var(--red)}
 </style>
-<style>.stu-katil{display:flex;gap:8px;margin-top:6px}.stu-katil input{flex:1;min-width:0}.et-upd{border:2px solid #f4b400;background:#fff8e1}.et-upd ol{padding-left:18px;margin:8px 0 0}.et-upd li{margin:6px 0}</style></head>
+<style>.stu-katil{display:flex;gap:8px;margin-top:6px}.stu-katil input{flex:1;min-width:0}.et-upd{border:2px solid #f4b400;background:#fff8e1}.et-upd ol{padding-left:18px;margin:8px 0 0}.et-upd li{margin:6px 0}</style><style>.et-ok{color:#1a7f4b;font-weight:700;margin:8px 0 0}.et-err{color:#b3261e;font-weight:700;margin:8px 0 0}</style></head>
 <body>
 <div id="splash" class="hide" role="dialog" aria-modal="true" aria-label="Hoş geldin">
 <div class="sp-stage" id="spStage"></div><div class="sp-cur l"></div><div class="sp-cur r"></div>
@@ -4987,7 +4987,7 @@ if(b.id==='etTest'){etTest(ov);return}
 if(b.id==='etShare'){etShareOut();return}
 if(b.id==='etDev'){const o=$('etOut');const s=sun();const link='https://'+URL_L+'/#ogrbag='+b64e({u:s.u,k:s.k});o.innerHTML='<div class="gon-out et-dev"><h4>Diğer cihazını öğretmen olarak bağla</h4><div class="gon-qr" id="etDQr"><span class="small">Karekod hazırlanıyor...</span></div><p class="small"><b>Bu karekod öğretmen anahtarını içerir. Öğrencilere gösterme, gruba atma.</b> Telefonunun kamerasıyla okut; uygulama açılınca öğretmen olarak bağlanır.</p><input type="text" readonly value="'+esc(link)+'" onclick="this.select()"></div>';const svg=await qrSvg(link);const q=$('etDQr');if(q)q.innerHTML=svg||'<p class="small">Karekod için internet gerekiyor; bağlantıyı kendine e-postayla gönderebilirsin.</p>';return}
 if(b.id==='etLCopy'){try{await navigator.clipboard.writeText($('etLinkIn').value);toast('Kopyalandı.',2000)}catch(x){$('etLinkIn').select()}return}
-if(b.id==='etSync'){b.disabled=true;try{await syncAll();toast('Eşitlendi.',2500)}catch(x){toast('Eşitlenemedi: '+esc(x.message),4000)}etabloRender();return}
+if(b.id==='etSync'){b.disabled=true;b.textContent='Eşitleniyor...';let msg;try{await syncAll();msg='<p class="et-ok">✓ Eşitlendi · '+new Date().toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'})+' · Ekip listesinde '+team.length+' öğrenci var.</p>';toast('Eşitlendi.',2500)}catch(x){msg='<p class="et-err">Eşitlenemedi: '+esc(x.message)+'. İnternet bağlantını kontrol edip yeniden dene.</p>'}etabloRender();const o=$('etOut');if(o)o.innerHTML=msg;return}
 if(b.id==='etOff'){if(!confirm('E-Tablo bağlantısı bu cihazdan kaldırılsın mı? Tablo Drive\'ında kalır.'))return;['tiyatro','siir'].forEach(bl=>{const v=sunRaw(bl);if(v&&v.k)sunRaw(bl,null)});etabloRender();return}
 if(b.id==='etX'){etClose()}});
 document.addEventListener('change',e=>{const t=e.target;if(!t.dataset.etk||!t.closest('#etabloBody'))return;const k=kurum();k[t.dataset.etk]=t.value.trim();save('kurum',k);syncEkip()});
