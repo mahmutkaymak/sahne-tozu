@@ -946,7 +946,7 @@ main>section{position:relative}
 <div class="sp-in"><h1>Sahne Tozu</h1><div class="imza imza-sp">✒ Hazırlayan: <b>Mahmut Kaymak</b></div><p>Okul tiyatro ekibinin oyunculuk atölyesi. Perde açılıyor, sen kimsin?</p>
 <div class="sp-btns"><button id="pickStu"><b>Öğrenciyim</b><span>Isın, skeçleri oku, rolünü ezberle, sesini dene</span></button><button id="pickTea"><b>Öğretmenim</b><span>Yıllık program, prova planı, ekip ve bütün araçlar</span></button></div>
 <p class="small" style="color:#ffd6dc">Seçimini sonra üstteki düğmeden değiştirebilirsin.</p>
-<form id="pinBox" class="pin-box hide" autocomplete="off"><b>Öğretmen şifresi</b><span>Bu bölüm ekip öğretmenine ait. Şifreyi bir kez gir, bu cihaz hatırlar.</span><input id="pinIn" type="password" inputmode="numeric" maxlength="12" aria-label="Öğretmen şifresi" placeholder="• • • •"><em id="pinMsg" aria-live="polite"></em><div class="pin-act"><button type="button" id="pinNo">Vazgeç</button><button type="submit" id="pinOk">Gir</button></div><button type="button" id="pinNew" class="pin-new">Yeni öğretmenim, kendi ekibimi kuracağım</button></form></div></div>
+<form id="pinBox" class="pin-box hide" autocomplete="off"><b>Öğretmen şifresi</b><span>Bu bölüm ekip öğretmenine ait. Şifreyi bir kez gir, bu cihaz hatırlar.</span><input id="pinIn" type="password" inputmode="text" autocapitalize="off" autocomplete="off" spellcheck="false" maxlength="24" aria-label="Öğretmen şifresi" placeholder="Şifre"><em id="pinMsg" aria-live="polite"></em><div class="pin-act"><button type="button" id="pinNo">Vazgeç</button><button type="submit" id="pinOk">Gir</button></div><button type="button" id="pinNew" class="pin-new">Yeni öğretmenim, kendi ekibimi kuracağım</button></form></div></div>
 <header class="curtain">
 <svg viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
 <defs>
@@ -3589,7 +3589,7 @@ $('homeNext').innerHTML='<h3>'+(progMode()==='esnek'?'Sıradaki buluşmalar':'Ö
 const setMode=m=>{save('mode',m);$('splash').classList.add('hide');document.body.classList.remove('lock');navRender();homeRender();route()};
 const showSplash=()=>{$('splash').classList.remove('hide');document.body.classList.add('lock');try{spStep(localStorage.getItem('sahneTozu.bolum')?2:1)}catch(e){}};
 $('pickStu').onclick=()=>setMode('ogrenci');
-const PINH='707b8bcd';
+const PINH='bff565d4';
 const pinHash=p=>{let x=2166136261>>>0;for(const c of new TextEncoder().encode('sahneTozu:'+p)){x^=c;x=Math.imul(x,16777619)>>>0}return x.toString(16).padStart(8,'0')};
 const pinAcik=()=>load('ogrAc')===PINH||load('ogrAc')==='SHEET';
 const pinClose=()=>{$('pinBox').classList.add('hide');$('pinIn').value='';$('pinMsg').textContent=''};
