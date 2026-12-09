@@ -3589,7 +3589,7 @@ $('homeNext').innerHTML='<h3>'+(progMode()==='esnek'?'Sıradaki buluşmalar':'Ö
 const setMode=m=>{save('mode',m);$('splash').classList.add('hide');document.body.classList.remove('lock');navRender();homeRender();route()};
 const showSplash=()=>{$('splash').classList.remove('hide');document.body.classList.add('lock');try{spStep(localStorage.getItem('sahneTozu.bolum')?2:1)}catch(e){}};
 $('pickStu').onclick=()=>setMode('ogrenci');
-const PINH='bff565d4';
+const PINH='56bdabf6';
 const pinHash=p=>{let x=2166136261>>>0;for(const c of new TextEncoder().encode('sahneTozu:'+p)){x^=c;x=Math.imul(x,16777619)>>>0}return x.toString(16).padStart(8,'0')};
 const pinAcik=()=>load('ogrAc')===PINH||load('ogrAc')==='SHEET';
 const pinClose=()=>{$('pinBox').classList.add('hide');$('pinIn').value='';$('pinMsg').textContent=''};
